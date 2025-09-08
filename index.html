@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Juice Vendor</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <header>
+        <h1>🍹 Fresh Juice Vendor</h1>
+    </header>
+
+    <main>
+        <section class="juice-menu">
+            <button onclick="handleOrder('Mango')">Mango</button>
+            <button onclick="handleOrder('Pineapple')">Pineapple</button>
+            <button onclick="handleOrder('Watermelon')">Watermelon</button>
+        </section>
+
+        <div id="confirmation" class="hidden">Your juice is on the way!</div>
+
+        <div id="juice-box" class="box"></div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Juice Vendor</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
